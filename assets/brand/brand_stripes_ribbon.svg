@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 64" width="100%" height="100%" preserveAspectRatio="none">
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Ochre Main Stripe (RESET) -->
+    <path d="M 0,24 C 260,18 480,34 720,36 C 960,38 1200,24 1440,16" stroke="#C48C40" stroke-width="4.5" />
+    <!-- Ochre Light Accent Stripe -->
+    <path d="M 0,32 C 240,28 440,38 680,42 C 920,44 1180,28 1440,20" stroke="#CF9F61" stroke-width="2.5" />
+    <!-- Sage Green Stripe (UNPLUG) -->
+    <path d="M 200,36 C 440,40 680,46 920,40 C 1120,34 1300,26 1440,25" stroke="#6F8572" stroke-width="4" />
+    <!-- Forest Green Stripe (EXPLORE) -->
+    <path d="M 460,44 C 700,48 940,44 1140,34 C 1260,28 1360,26 1440,30" stroke="#253125" stroke-width="4.5" />
+  </g>
+</svg>
