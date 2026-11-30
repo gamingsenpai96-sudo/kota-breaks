@@ -954,7 +954,7 @@ button {
 
 .manifesto-stripes-stage {
   width: 100%;
-  max-width: 640px;
+  max-width: none;
   height: clamp(30px, 4vw, 48px);
   overflow: hidden;
   margin: 1.5rem 0 0.5rem;
@@ -1117,14 +1117,14 @@ button {
   margin-bottom: 5rem;
 }
 
-/* Signature Brand Stripes Accents for Section Intros */
+/* Signature Brand Stripes Accents for Section Intros — Full-Bleed Edge-to-Edge */
 .exp-brand-stripes-accent,
 .cg-brand-stripes-accent,
 .routes-brand-stripes-accent {
-  width: 100%;
-  max-width: 680px;
-  height: clamp(26px, 3.5vw, 42px);
-  margin: 0.85rem 0 1.25rem;
+  width: 100vw;
+  max-width: none;
+  height: clamp(28px, 3.8vw, 46px);
+  margin: 0.85rem calc(50% - 50vw) 1.25rem;
   overflow: hidden;
   line-height: 0;
   display: block;
@@ -1141,7 +1141,7 @@ button {
 
 .partner-brand-stripes-accent {
   width: 100%;
-  max-width: 480px;
+  max-width: none;
   height: clamp(24px, 3vw, 36px);
   margin: 0.65rem 0 1rem;
   overflow: hidden;
@@ -1156,11 +1156,12 @@ button {
   display: block;
 }
 
-/* Connectors between individual experience articles */
+/* Connectors between individual experience articles — Full-Bleed Edge-to-Edge */
 .exp-stripes-connector {
-  width: 100%;
+  width: 100vw;
+  max-width: none;
   height: clamp(32px, 4vw, 50px);
-  margin: 2rem 0 3rem;
+  margin: 2rem calc(50% - 50vw) 3rem;
   overflow: hidden;
   line-height: 0;
   display: block;
