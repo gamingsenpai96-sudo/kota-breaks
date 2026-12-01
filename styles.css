@@ -1128,24 +1128,6 @@ button {
   display: block;
 }
 
-.partner-brand-stripes-accent {
-  grid-column: 1 / -1;
-  width: calc(100% + (var(--pc-pad-x, 3.5rem) * 2));
-  max-width: none;
-  height: clamp(95px, 13vw, 195px);
-  margin: 0.5rem calc(var(--pc-pad-x, 3.5rem) * -1) calc(var(--pc-pad-y, 3.5rem) * -1);
-  overflow: hidden;
-  line-height: 0;
-  display: block;
-}
-
-.partner-brand-stripes-accent img {
-  width: 100%;
-  height: 100%;
-  object-fit: fill;
-  display: block;
-}
-
 /* Connectors between individual experience articles — Full-Bleed Edge-to-Edge */
 .exp-stripes-connector {
   width: 100vw;
@@ -2940,12 +2922,12 @@ button {
    -------------------------------------------------------------------------- */
 
 .partnership-section {
-  padding: 6.5rem 0;
+  padding: 5.5rem 0;
   background-color: var(--bg-canvas);
 }
 
 .partnership-card {
-  --pc-pad-y: 3.5rem;
+  --pc-pad-y: 3.25rem;
   --pc-pad-x: 3.5rem;
   background: var(--bg-card);
   border: 1px solid var(--border-warm);
@@ -2953,9 +2935,9 @@ button {
   padding: var(--pc-pad-y) var(--pc-pad-x);
   display: grid;
   grid-template-columns: 1fr;
-  gap: 3.5rem;
+  gap: 3rem;
   box-shadow: var(--shadow-medium);
-  align-items: start;
+  align-items: center;
   overflow: hidden;
 }
 
