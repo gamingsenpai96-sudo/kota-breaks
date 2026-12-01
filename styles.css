@@ -578,7 +578,7 @@ button {
   min-height: 100svh;
   display: flex;
   align-items: center;
-  padding: 7.5rem 0 4.5rem;
+  padding: 7.5rem 0 clamp(7rem, 15vw, 13.5rem);
   overflow: hidden;
   background-color: #1a221a;
 }
@@ -1113,8 +1113,14 @@ button {
 }
 
 .exp-section-intro {
-  max-width: 820px;
+  width: 100%;
+  max-width: none;
   margin-bottom: 5rem;
+}
+
+.exp-section-intro .section-display-title,
+.exp-section-intro .section-display-subtitle {
+  max-width: 820px;
 }
 
 /* Signature Brand Stripes Accents for Section Intros — Full-Bleed Edge-to-Edge */
@@ -2144,8 +2150,14 @@ button {
 }
 
 .cg-section-intro {
-  max-width: 860px;
+  width: 100%;
+  max-width: none;
   margin-bottom: 5rem;
+}
+
+.cg-section-intro .section-display-title,
+.cg-section-intro .section-display-subtitle {
+  max-width: 860px;
 }
 
 .cg-feature-block {
@@ -2410,8 +2422,14 @@ button {
 }
 
 .routes-section-header {
-  max-width: 860px;
+  width: 100%;
+  max-width: none;
   margin-bottom: 3.5rem;
+}
+
+.routes-section-header .section-display-title,
+.routes-section-header .section-display-subtitle {
+  max-width: 860px;
 }
 
 .routes-app-container {
