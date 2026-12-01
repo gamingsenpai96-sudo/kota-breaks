@@ -578,7 +578,7 @@ button {
   min-height: 100svh;
   display: flex;
   align-items: center;
-  padding: 7.5rem 0 clamp(7rem, 15vw, 13.5rem);
+  padding: 6rem 0 clamp(10rem, 14vw, 13.5rem);
   overflow: hidden;
   background-color: #1a221a;
 }
@@ -672,7 +672,7 @@ button {
   bottom: 0;
   left: 0;
   width: 100%;
-  height: clamp(95px, 13vw, 190px);
+  height: clamp(80px, 10.5vw, 150px);
   overflow: hidden;
   z-index: 3;
   pointer-events: none;
