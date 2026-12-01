@@ -930,21 +930,21 @@ button {
   left: 1.5rem;
 }
 
-.mc-quote {
+.manifesto-callout .mc-quote {
   font-family: var(--font-heading);
-  font-size: clamp(1.65rem, 2.5vw, 2.25rem);
+  font-size: clamp(1.75rem, 2.5vw, 2.35rem);
   font-weight: 500;
   color: var(--dark-green);
-  letter-spacing: 0.012em;
+  letter-spacing: 0.015em;
   word-spacing: 0.06em;
-  line-height: 1.35;
+  line-height: 1.32;
   margin-bottom: 1rem;
   position: relative;
   z-index: 1;
 }
 
 .mc-author {
-  font-size: 0.82rem;
+  font-size: 0.85rem;
   font-weight: 700;
   letter-spacing: 0.12em;
   color: var(--dark-yellow);
@@ -952,29 +952,12 @@ button {
   display: block;
 }
 
-.manifesto-stripes-stage {
-  width: 100%;
-  max-width: none;
-  height: clamp(90px, 12vw, 160px);
-  overflow: hidden;
-  margin: 1.5rem 0 0.75rem;
-  line-height: 0;
-  display: block;
-}
-
-.manifesto-stripes-stage img {
-  width: 100%;
-  height: 100%;
-  object-fit: fill;
-  display: block;
-}
-
 .manifesto-pillars-trio {
   display: grid;
   grid-template-columns: 1fr;
-  gap: 1.5rem;
-  margin-top: 1rem;
-  padding-top: 2rem;
+  gap: 1.75rem;
+  margin-top: 1.5rem;
+  padding-top: 2.25rem;
   border-top: 1px solid var(--border-light);
 }
 
@@ -987,23 +970,23 @@ button {
 .mpt-item {
   display: flex;
   flex-direction: column;
-  gap: 0.35rem;
+  gap: 0.45rem;
 }
 
 .mpt-num {
   font-family: var(--font-heading);
-  font-size: 1.2rem;
+  font-size: 1.45rem;
   color: var(--dark-yellow);
 }
 
 .mpt-item strong {
-  font-size: 0.88rem;
+  font-size: 1.02rem;
   color: var(--dark-green);
 }
 
 .mpt-item p {
-  font-size: 0.78rem !important;
-  line-height: 1.5 !important;
+  font-size: 0.9rem !important;
+  line-height: 1.58 !important;
   color: var(--text-faint) !important;
 }
 
@@ -1146,10 +1129,11 @@ button {
 }
 
 .partner-brand-stripes-accent {
-  width: 100%;
+  grid-column: 1 / -1;
+  width: calc(100% + (var(--pc-pad-x, 3.5rem) * 2));
   max-width: none;
-  height: clamp(75px, 10vw, 135px);
-  margin: 0.75rem 0 1.25rem;
+  height: clamp(95px, 13vw, 195px);
+  margin: 0.5rem calc(var(--pc-pad-x, 3.5rem) * -1) calc(var(--pc-pad-y, 3.5rem) * -1);
   overflow: hidden;
   line-height: 0;
   display: block;
@@ -2961,15 +2945,18 @@ button {
 }
 
 .partnership-card {
+  --pc-pad-y: 3.5rem;
+  --pc-pad-x: 3.5rem;
   background: var(--bg-card);
   border: 1px solid var(--border-warm);
   border-radius: var(--radius-lg);
-  padding: 3.5rem;
+  padding: var(--pc-pad-y) var(--pc-pad-x);
   display: grid;
   grid-template-columns: 1fr;
   gap: 3.5rem;
   box-shadow: var(--shadow-medium);
   align-items: start;
+  overflow: hidden;
 }
 
 @media (min-width: 960px) {
@@ -3438,7 +3425,9 @@ button {
 
   /* Partnership Card */
   .partnership-card {
-    padding: 2.25rem 1.5rem;
+    --pc-pad-y: 2.25rem;
+    --pc-pad-x: 1.5rem;
+    padding: var(--pc-pad-y) var(--pc-pad-x);
     gap: 2.5rem;
   }
 
@@ -3586,7 +3575,9 @@ button {
 
   /* Partnership Card & Form */
   .partnership-card {
-    padding: 1.75rem 1.15rem;
+    --pc-pad-y: 1.75rem;
+    --pc-pad-x: 1.15rem;
+    padding: var(--pc-pad-y) var(--pc-pad-x);
     gap: 2rem;
   }
 
